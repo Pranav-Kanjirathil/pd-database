@@ -1,1 +1,0 @@
-Open index.html directly or deploy this folder as a static site on Vercel (Other framework, no build). No authentication. Browser-local demo only; not a shared database. Do not use real records on public hosting. JSON personnel merge and full JSON export; history restoration and spreadsheet/PDF import not implemented. Study content is paraphrased, not complete SOP transcription.
